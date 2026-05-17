@@ -1,0 +1,11 @@
+E:\.NET practice\EmployeeManagement-API\EMS\EmployeeManagement.Domain\bin\Debug\net8.0\EmployeeManagement.Domain.deps.json
+E:\.NET practice\EmployeeManagement-API\EMS\EmployeeManagement.Domain\bin\Debug\net8.0\EmployeeManagement.Domain.dll
+E:\.NET practice\EmployeeManagement-API\EMS\EmployeeManagement.Domain\bin\Debug\net8.0\EmployeeManagement.Domain.pdb
+E:\.NET practice\EmployeeManagement-API\EMS\EmployeeManagement.Domain\obj\Debug\net8.0\EmployeeManagement.Domain.GeneratedMSBuildEditorConfig.editorconfig
+E:\.NET practice\EmployeeManagement-API\EMS\EmployeeManagement.Domain\obj\Debug\net8.0\EmployeeManagement.Domain.AssemblyInfoInputs.cache
+E:\.NET practice\EmployeeManagement-API\EMS\EmployeeManagement.Domain\obj\Debug\net8.0\EmployeeManagement.Domain.AssemblyInfo.cs
+E:\.NET practice\EmployeeManagement-API\EMS\EmployeeManagement.Domain\obj\Debug\net8.0\EmployeeManagement.Domain.csproj.CoreCompileInputs.cache
+E:\.NET practice\EmployeeManagement-API\EMS\EmployeeManagement.Domain\obj\Debug\net8.0\EmployeeManagement.Domain.dll
+E:\.NET practice\EmployeeManagement-API\EMS\EmployeeManagement.Domain\obj\Debug\net8.0\refint\EmployeeManagement.Domain.dll
+E:\.NET practice\EmployeeManagement-API\EMS\EmployeeManagement.Domain\obj\Debug\net8.0\EmployeeManagement.Domain.pdb
+E:\.NET practice\EmployeeManagement-API\EMS\EmployeeManagement.Domain\obj\Debug\net8.0\ref\EmployeeManagement.Domain.dll

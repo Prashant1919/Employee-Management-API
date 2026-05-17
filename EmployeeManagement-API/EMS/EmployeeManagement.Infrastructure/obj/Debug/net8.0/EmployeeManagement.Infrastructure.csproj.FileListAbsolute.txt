@@ -1,0 +1,17 @@
+E:\.NET practice\EmployeeManagement-API\EMS\EmployeeManagement.Infrastructure\bin\Debug\net8.0\EmployeeManagement.Infrastructure.deps.json
+E:\.NET practice\EmployeeManagement-API\EMS\EmployeeManagement.Infrastructure\bin\Debug\net8.0\EmployeeManagement.Infrastructure.runtimeconfig.json
+E:\.NET practice\EmployeeManagement-API\EMS\EmployeeManagement.Infrastructure\bin\Debug\net8.0\EmployeeManagement.Infrastructure.dll
+E:\.NET practice\EmployeeManagement-API\EMS\EmployeeManagement.Infrastructure\bin\Debug\net8.0\EmployeeManagement.Infrastructure.pdb
+E:\.NET practice\EmployeeManagement-API\EMS\EmployeeManagement.Infrastructure\bin\Debug\net8.0\EmployeeManagement.Domain.dll
+E:\.NET practice\EmployeeManagement-API\EMS\EmployeeManagement.Infrastructure\bin\Debug\net8.0\EmployeeManagement.Domain.pdb
+E:\.NET practice\EmployeeManagement-API\EMS\EmployeeManagement.Infrastructure\obj\Debug\net8.0\EmployeeManagement.Infrastructure.csproj.AssemblyReference.cache
+E:\.NET practice\EmployeeManagement-API\EMS\EmployeeManagement.Infrastructure\obj\Debug\net8.0\EmployeeManagement.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+E:\.NET practice\EmployeeManagement-API\EMS\EmployeeManagement.Infrastructure\obj\Debug\net8.0\EmployeeManagement.Infrastructure.AssemblyInfoInputs.cache
+E:\.NET practice\EmployeeManagement-API\EMS\EmployeeManagement.Infrastructure\obj\Debug\net8.0\EmployeeManagement.Infrastructure.AssemblyInfo.cs
+E:\.NET practice\EmployeeManagement-API\EMS\EmployeeManagement.Infrastructure\obj\Debug\net8.0\EmployeeManagement.Infrastructure.csproj.CoreCompileInputs.cache
+E:\.NET practice\EmployeeManagement-API\EMS\EmployeeManagement.Infrastructure\obj\Debug\net8.0\Employee.66F3489C.Up2Date
+E:\.NET practice\EmployeeManagement-API\EMS\EmployeeManagement.Infrastructure\obj\Debug\net8.0\EmployeeManagement.Infrastructure.dll
+E:\.NET practice\EmployeeManagement-API\EMS\EmployeeManagement.Infrastructure\obj\Debug\net8.0\refint\EmployeeManagement.Infrastructure.dll
+E:\.NET practice\EmployeeManagement-API\EMS\EmployeeManagement.Infrastructure\obj\Debug\net8.0\EmployeeManagement.Infrastructure.pdb
+E:\.NET practice\EmployeeManagement-API\EMS\EmployeeManagement.Infrastructure\obj\Debug\net8.0\EmployeeManagement.Infrastructure.genruntimeconfig.cache
+E:\.NET practice\EmployeeManagement-API\EMS\EmployeeManagement.Infrastructure\obj\Debug\net8.0\ref\EmployeeManagement.Infrastructure.dll

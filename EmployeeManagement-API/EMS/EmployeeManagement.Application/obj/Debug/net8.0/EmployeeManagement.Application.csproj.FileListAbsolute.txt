@@ -1,0 +1,17 @@
+E:\.NET practice\EmployeeManagement-API\EMS\EmployeeManagement.Application\bin\Debug\net8.0\EmployeeManagement.Application.deps.json
+E:\.NET practice\EmployeeManagement-API\EMS\EmployeeManagement.Application\bin\Debug\net8.0\EmployeeManagement.Application.dll
+E:\.NET practice\EmployeeManagement-API\EMS\EmployeeManagement.Application\bin\Debug\net8.0\EmployeeManagement.Application.pdb
+E:\.NET practice\EmployeeManagement-API\EMS\EmployeeManagement.Application\bin\Debug\net8.0\EmployeeManagement.Domain.dll
+E:\.NET practice\EmployeeManagement-API\EMS\EmployeeManagement.Application\bin\Debug\net8.0\EmployeeManagement.Infrastructure.dll
+E:\.NET practice\EmployeeManagement-API\EMS\EmployeeManagement.Application\bin\Debug\net8.0\EmployeeManagement.Domain.pdb
+E:\.NET practice\EmployeeManagement-API\EMS\EmployeeManagement.Application\bin\Debug\net8.0\EmployeeManagement.Infrastructure.pdb
+E:\.NET practice\EmployeeManagement-API\EMS\EmployeeManagement.Application\obj\Debug\net8.0\EmployeeManagement.Application.csproj.AssemblyReference.cache
+E:\.NET practice\EmployeeManagement-API\EMS\EmployeeManagement.Application\obj\Debug\net8.0\EmployeeManagement.Application.GeneratedMSBuildEditorConfig.editorconfig
+E:\.NET practice\EmployeeManagement-API\EMS\EmployeeManagement.Application\obj\Debug\net8.0\EmployeeManagement.Application.AssemblyInfoInputs.cache
+E:\.NET practice\EmployeeManagement-API\EMS\EmployeeManagement.Application\obj\Debug\net8.0\EmployeeManagement.Application.AssemblyInfo.cs
+E:\.NET practice\EmployeeManagement-API\EMS\EmployeeManagement.Application\obj\Debug\net8.0\EmployeeManagement.Application.csproj.CoreCompileInputs.cache
+E:\.NET practice\EmployeeManagement-API\EMS\EmployeeManagement.Application\obj\Debug\net8.0\Employee.16DA35CB.Up2Date
+E:\.NET practice\EmployeeManagement-API\EMS\EmployeeManagement.Application\obj\Debug\net8.0\EmployeeManagement.Application.dll
+E:\.NET practice\EmployeeManagement-API\EMS\EmployeeManagement.Application\obj\Debug\net8.0\refint\EmployeeManagement.Application.dll
+E:\.NET practice\EmployeeManagement-API\EMS\EmployeeManagement.Application\obj\Debug\net8.0\EmployeeManagement.Application.pdb
+E:\.NET practice\EmployeeManagement-API\EMS\EmployeeManagement.Application\obj\Debug\net8.0\ref\EmployeeManagement.Application.dll
